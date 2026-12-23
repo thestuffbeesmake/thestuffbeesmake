@@ -18,7 +18,7 @@ Favorite Characters: Piers, Gladion, Leon, Baron Helmut Zemo (#THEZemoGirl), Fra
    <p align="center">
 Additionally: I'm bisexual, alternative, and a furry! We don't judge here unless you're a bad person. 💝 
      <p align="center">       
-DNI if: You call my ponies "whitewashed" + Basic DNI criteria (You support MAGA, you're homophobic, you're anti-abortion, you're anti-feminist, or you kin/defend murderers, etc.)
+DNI if: You call my ponies "whitewashed" + Basic DNI criteria (You support MAGA, you're homophobic, you're anti-abortion, you're anti-feminist, or you kin/defend murderers, etc.) Your name will only specifically end up on my DNI list if you have done something that leads me to no longer want to interact with you in any way. My DNI list is mine to make, it is my right to put whoever I want on it, and I will not take you off no matter how much you complain.
   <p align="center"> 
 <p align="center"> 
  <source media=" (prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/6a857c0b-a41b-4b04-a8e7-feebc615273c" width="300">
